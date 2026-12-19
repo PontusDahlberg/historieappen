@@ -1,0 +1,42 @@
+# Miljövariabler & hemligheter
+.env
+.env.*
+!.env.example
+*.env
+secrets/
+credentials/
+
+# Nycklar, certifikat & tokens
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+id_rsa*
+id_ed25519*
+*.ppk
+.npmrc
+.pypirc
+.netrc
+
+# Moln-, databas- & konfigurationsfiler med inloggning
+.aws/
+.gcp/
+.azure/
+firebase-adminsdk*.json
+service-account*.json
+*.sqlite
+*.sqlite3
+*.db
+
+# Lokala loggar & backuper (innehåller ofta tokens i klartext)
+*.log
+npm-debug.log*
+logs/
+backups/
+*.bak
+*.sql.gz
+
+# AI- & editor-konfigurationer som inte ska manipuleras av agenten
+.vscode/tasks.json
+.claude/
